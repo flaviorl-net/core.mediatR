@@ -1,0 +1,11 @@
+C:\Users\flavi\source\repos\mediator\mediator\bin\Debug\net10.0\mediatR.deps.json
+C:\Users\flavi\source\repos\mediator\mediator\bin\Debug\net10.0\mediatR.dll
+C:\Users\flavi\source\repos\mediator\mediator\bin\Debug\net10.0\mediatR.pdb
+C:\Users\flavi\source\repos\mediator\mediator\obj\Debug\net10.0\mediatR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\flavi\source\repos\mediator\mediator\obj\Debug\net10.0\mediatR.AssemblyInfoInputs.cache
+C:\Users\flavi\source\repos\mediator\mediator\obj\Debug\net10.0\mediatR.AssemblyInfo.cs
+C:\Users\flavi\source\repos\mediator\mediator\obj\Debug\net10.0\mediatR.csproj.CoreCompileInputs.cache
+C:\Users\flavi\source\repos\mediator\mediator\obj\Debug\net10.0\mediatR.dll
+C:\Users\flavi\source\repos\mediator\mediator\obj\Debug\net10.0\refint\mediatR.dll
+C:\Users\flavi\source\repos\mediator\mediator\obj\Debug\net10.0\mediatR.pdb
+C:\Users\flavi\source\repos\mediator\mediator\obj\Debug\net10.0\ref\mediatR.dll
